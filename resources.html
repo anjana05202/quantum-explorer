@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning Resources — Quantum Explorer</title>
+  <meta name="description" content="Curated free courses, tools, books, and communities to learn quantum computing. Annotated so you know exactly where to start.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="atmosphere"></div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span class="nav-logo-icon">Q</span> Quantum Explorer</a>
+      <button class="nav-hamburger" onclick="toggleNav()" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fundamentals.html">Fundamentals</a></li>
+        <li><a href="applications.html">Applications</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="resources.html" class="active">Resources</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero container reveal">
+    <h1>Learning Resources</h1>
+    <p>A curated, annotated collection of the best resources to learn quantum computing — from complete beginner to advanced practitioner.</p>
+  </header>
+
+  <main class="section container" style="max-width: 800px;">
+
+    <div class="resource-group reveal">
+      <h3>🎓 Beginner-Friendly Courses</h3>
+      <p style="color: var(--color-text-muted); margin-bottom: 24px; font-size: 0.93rem;">Start here if you're new to quantum computing. No physics background needed.</p>
+
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--free">Free</span>
+        <div class="resource-info">
+          <h4><a href="https://www.open.edu/openlearn/science-maths-technology/introduction-quantum-computing/content-section-0" target="_blank" rel="noopener">Open University — Introduction to Quantum Computing ↗</a></h4>
+          <p>Excellent free taster course from the UK's Open University. Covers qubits, quantum gates, and circuits with clear explanations. Earn a free Statement of Participation on completion. Highly rated by beginners — a perfect starting point.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--free">Free</span>
+        <div class="resource-info">
+          <h4><a href="https://quantum.country" target="_blank" rel="noopener">Quantum Country — "Quantum Computing for the Very Curious" ↗</a></h4>
+          <p>An innovative, essay-style introduction that uses built-in spaced repetition to help you actually retain what you learn. No heavy maths — builds intuition through visual reasoning and clear writing. Takes about 6–15 hours.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--free">Free</span>
+        <div class="resource-info">
+          <h4><a href="https://www.edx.org/learn/quantum-computing/the-university-of-chicago-quantum-computing-for-everyone" target="_blank" rel="noopener">edX — University of Chicago: Quantum Computing for Everyone ↗</a></h4>
+          <p>A beginner-friendly certification (~3 months, self-paced) that makes quantum concepts accessible without heavy mathematics. Audit for free or pay for the certificate.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--free">Free</span>
+        <div class="resource-info">
+          <h4><a href="https://skillsbuild.org/students/course-catalog/quantum-computing" target="_blank" rel="noopener">IBM SkillsBuild — Quantum Computing for Students ↗</a></h4>
+          <p>Free, structured introduction designed for students. Hear from real computer scientists about research happening now. Earn a digital badge on completion.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="resource-group reveal">
+      <h3>🛠️ Hands-On Learning &amp; Coding</h3>
+      <p style="color: var(--color-text-muted); margin-bottom: 24px; font-size: 0.93rem;">Once you understand the basics, start writing and running quantum code.</p>
+
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--tool">Tool</span>
+        <div class="resource-info">
+          <h4><a href="https://learning.quantum.ibm.com/" target="_blank" rel="noopener">IBM Quantum Learning (Qiskit) ↗</a></h4>
+          <p>The most popular free hands-on quantum coding resource. Interactive Jupyter notebooks with diagrams, tutorials, and access to real quantum hardware through the cloud. The single most recommended resource for practical quantum programming.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--tool">Tool</span>
+        <div class="resource-info">
+          <h4><a href="https://quantum.microsoft.com/en-us/experience/quantum-katas" target="_blank" rel="noopener">Microsoft Quantum Katas ↗</a></h4>
+          <p>Self-paced, test-driven coding exercises for learning quantum algorithms. Perfect for programmers who learn best by doing. Each "kata" takes 30–120 minutes.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--tool">Tool</span>
+        <div class="resource-info">
+          <h4><a href="https://quantumai.google/cirq" target="_blank" rel="noopener">Google Cirq ↗</a></h4>
+          <p>Google's open-source Python framework for writing, manipulating, and optimising quantum circuits. Good documentation and tutorials for Google's quantum ecosystem.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--tool">Tool</span>
+        <div class="resource-info">
+          <h4><a href="https://pennylane.ai/" target="_blank" rel="noopener">PennyLane by Xanadu ↗</a></h4>
+          <p>A cross-platform Python library for quantum machine learning, quantum chemistry, and quantum computing. Excellent demos and learning resources. Particularly useful for the intersection of quantum computing and AI.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="resource-group reveal">
+      <h3>🎯 Intermediate &amp; Advanced Courses</h3>
+      <p style="color: var(--color-text-muted); margin-bottom: 24px; font-size: 0.93rem;">For deeper understanding once you've grasped the fundamentals.</p>
+
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--free">Free</span>
+        <div class="resource-info">
+          <h4><a href="https://ocw.mit.edu/courses/18-435j-quantum-computation-fall-2003/" target="_blank" rel="noopener">MIT OCW — Quantum Computation (Peter Shor) ↗</a></h4>
+          <p>A full semester course taught by Peter Shor himself — the inventor of Shor's algorithm. Covers quantum logic, algorithms, error correction, and complexity theory. 30–50 hours. The gold standard for serious learners.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--free">Free</span>
+        <div class="resource-info">
+          <h4><a href="https://ocw.mit.edu/courses/8-370x-quantum-information-science-i-spring-2018/" target="_blank" rel="noopener">MIT OCW — Quantum Information Science Series (I, II, III) ↗</a></h4>
+          <p>A comprehensive multi-course series covering quantum information theory, protocols, algorithms, and computation models. No cost, no sign-up. Each course takes 10–40 hours.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--course">Paid</span>
+        <div class="resource-info">
+          <h4><a href="https://www.coursera.org/specializations/packt-the-complete-quantum-computing-course-for-beginners" target="_blank" rel="noopener">Coursera — Complete Quantum Computing Course ↗</a></h4>
+          <p>Goes from foundations through to implementing algorithms on real quantum hardware. Covers Python, Qiskit, and major algorithms. Free to audit; paid for certificate.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--course">Cert</span>
+        <div class="resource-info">
+          <h4><a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-quantum-developer/" target="_blank" rel="noopener">Microsoft Azure Quantum Developer Certification ↗</a></h4>
+          <p>A free, practical certification covering quantum programming with Q#, algorithms, and resource estimation on Azure Quantum hardware. Industry-recognised credential.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="resource-group reveal">
+      <h3>📚 Recommended Books</h3>
+      <p style="color: var(--color-text-muted); margin-bottom: 24px; font-size: 0.93rem;">For those who prefer deeper, structured reading.</p>
+
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--book">Book</span>
+        <div class="resource-info">
+          <h4>"Quantum Computing: An Applied Approach" — Jack Hidary</h4>
+          <p>Practical and accessible, with code examples in Qiskit, Cirq, and Forest. Great for people who want to understand quantum computing through application rather than pure theory.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--book">Book</span>
+        <div class="resource-info">
+          <h4>"Quantum Computation and Quantum Information" — Nielsen &amp; Chuang</h4>
+          <p>The definitive textbook in the field, often called "Mike and Ike." Comprehensive and rigorous. Best for advanced learners or those pursuing academic paths.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--book">Book</span>
+        <div class="resource-info">
+          <h4>"Quantum Computing Since Democritus" — Scott Aaronson</h4>
+          <p>A fascinating, conversational tour through quantum computing, computational complexity, and philosophy. Not a textbook — more like a brilliant lecture series. Highly readable.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--book">Book</span>
+        <div class="resource-info">
+          <h4>"Dancing with Qubits" — Robert S. Sutor</h4>
+          <p>Written for people without a physics background. Covers the mathematics, physics, and computer science in an approachable way. A good bridge between popular science and technical depth.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="resource-group reveal">
+      <h3>🌐 Communities &amp; Staying Current</h3>
+      <p style="color: var(--color-text-muted); margin-bottom: 24px; font-size: 0.93rem;">Connect with other learners and stay up to date with the field.</p>
+
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--community">Community</span>
+        <div class="resource-info">
+          <h4><a href="https://quantumcomputing.stackexchange.com/" target="_blank" rel="noopener">Quantum Computing Stack Exchange ↗</a></h4>
+          <p>Active Q&A community for quantum computing questions at all levels. Great place to get specific technical questions answered by experts.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--community">Community</span>
+        <div class="resource-info">
+          <h4><a href="https://qiskit.slack.com" target="_blank" rel="noopener">Qiskit Slack Community ↗</a></h4>
+          <p>IBM's official Qiskit community. Active channels for beginners, algorithms, hardware, and more. Good place to ask questions and find collaborators.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--community">Community</span>
+        <div class="resource-info">
+          <h4><a href="https://thequantuminsider.com/" target="_blank" rel="noopener">The Quantum Insider ↗</a></h4>
+          <p>One of the best sources for quantum computing industry news, analysis, and trends. Publishes expert predictions, company analysis, and market data.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--community">Community</span>
+        <div class="resource-info">
+          <h4><a href="https://www.reddit.com/r/QuantumComputing/" target="_blank" rel="noopener">r/QuantumComputing on Reddit ↗</a></h4>
+          <p>Active subreddit for news, discussions, career advice, and learning resources. A mix of beginners and experts.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--community">Community</span>
+        <div class="resource-info">
+          <h4><a href="https://arxiv.org/list/quant-ph/new" target="_blank" rel="noopener">arXiv — Quantum Physics ↗</a></h4>
+          <p>The preprint server where researchers publish their latest work. Not for beginners, but essential once you're comfortable with the basics.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="resource-group reveal">
+      <h3>▶️ YouTube Channels</h3>
+      <p style="color: var(--color-text-muted); margin-bottom: 24px; font-size: 0.93rem;">Visual learners — these channels explain quantum concepts exceptionally well.</p>
+
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--free">Free</span>
+        <div class="resource-info">
+          <h4><a href="https://www.youtube.com/c/3blue1brown" target="_blank" rel="noopener">3Blue1Brown ↗</a></h4>
+          <p>Beautifully animated explanations of linear algebra and mathematics underlying quantum computing. Start with the "Essence of Linear Algebra" series.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--free">Free</span>
+        <div class="resource-info">
+          <h4><a href="https://www.youtube.com/@qaboratory_qiskit" target="_blank" rel="noopener">Qiskit (IBM) YouTube Channel ↗</a></h4>
+          <p>Official Qiskit channel with tutorials, live coding sessions, and lectures. The "Qiskit Global Summer School" recordings are particularly valuable.</p>
+        </div>
+      </div>
+      <div class="resource-item">
+        <span class="resource-tag resource-tag--free">Free</span>
+        <div class="resource-info">
+          <h4><a href="https://www.youtube.com/c/minutephysics" target="_blank" rel="noopener">MinutePhysics ↗</a></h4>
+          <p>Short, clear animations explaining physics concepts including quantum mechanics. Great for quick conceptual overviews.</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Quantum Explorer</div>
+      <ul class="footer-links">
+        <li><a href="fundamentals.html">Fundamentals</a></li>
+        <li><a href="applications.html">Applications</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="resources.html">Resources</a></li>
+      </ul>
+      <div class="footer-note">An open educational resource created by Anjana. Content researched and verified as of March 2026.<br>Built as a learning project with Claude AI assistance.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

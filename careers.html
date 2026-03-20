@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Computing Careers — Quantum Explorer</title>
+  <meta name="description" content="Explore quantum computing career paths, job roles, salary ranges, and a step-by-step learning roadmap from beginner to employable.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="atmosphere"></div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span class="nav-logo-icon">Q</span> Quantum Explorer</a>
+      <button class="nav-hamburger" onclick="toggleNav()" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fundamentals.html">Fundamentals</a></li>
+        <li><a href="applications.html">Applications</a></li>
+        <li><a href="careers.html" class="active">Careers</a></li>
+        <li><a href="resources.html">Resources</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero container reveal">
+    <h1>Careers in Quantum Computing</h1>
+    <p>A growing field with high salaries, strong demand, and multiple entry points. Here's what you need to know.</p>
+  </header>
+
+  <section class="section container">
+    <div class="section-header reveal">
+      <h2>The Job Market at a Glance</h2>
+      <p>Quantum computing is still early-stage, which means demand for skilled people far outstrips supply.</p>
+    </div>
+    <div class="stats-row reveal reveal-d1">
+      <div class="stat-item">
+        <div class="stat-number">$80K–$215K</div>
+        <div class="stat-label">Salary range (US, 2026)</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">$164K</div>
+        <div class="stat-label">Average for QC engineers</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">1,400+</div>
+        <div class="stat-label">Active job listings (Indeed, 2026)</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">32.7%</div>
+        <div class="stat-label">Industry annual growth rate</div>
+      </div>
+    </div>
+    <p class="text-center reveal" style="color: var(--color-text-dim); font-size: 0.85rem; margin-top: 8px;">Salary data sourced from Glassdoor, ZipRecruiter, and PatentPC (March 2026). Ranges vary by experience, location, and employer.</p>
+  </section>
+
+  <section class="section container" style="padding-top: 0;">
+    <div class="section-header reveal">
+      <h2>Key Job Roles</h2>
+      <p>Quantum computing needs people from multiple disciplines — not just physicists.</p>
+    </div>
+    <div class="card-grid card-grid--2">
+      <div class="card reveal">
+        <div class="card-icon card-icon--blue">💻</div>
+        <h3>Quantum Software Developer</h3>
+        <p>Write and optimise quantum algorithms using frameworks like Qiskit, Cirq, or Q#. Strong programming skills (Python) and understanding of linear algebra are essential. One of the most accessible entry points.</p>
+        <div class="salary-card mt-16"><span class="role">Typical Salary (US)</span><span class="range">$100K – $180K</span></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon card-icon--green">🔧</div>
+        <h3>Quantum Hardware Engineer</h3>
+        <p>Design, build, and maintain quantum computing hardware — qubits, cryogenic systems, and control electronics. Backgrounds in electrical engineering, physics, or materials science.</p>
+        <div class="salary-card mt-16"><span class="role">Typical Salary (US)</span><span class="range">$110K – $200K</span></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon card-icon--violet">🔬</div>
+        <h3>Quantum Research Scientist</h3>
+        <p>Advance the theoretical and experimental foundations of quantum computing. Typically requires a PhD in physics, computer science, or mathematics. Roles exist in academia, national labs, and major tech companies.</p>
+        <div class="salary-card mt-16"><span class="role">Typical Salary (US)</span><span class="range">$120K – $215K</span></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon card-icon--amber">🧮</div>
+        <h3>Quantum Algorithm Developer</h3>
+        <p>Design new quantum algorithms or adapt existing ones for specific applications. Requires deep understanding of quantum mechanics and computational complexity.</p>
+        <div class="salary-card mt-16"><span class="role">Typical Salary (US)</span><span class="range">$110K – $190K</span></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon card-icon--rose">🔐</div>
+        <h3>Quantum Cryptography Specialist</h3>
+        <p>Develop quantum-safe encryption methods or work on quantum key distribution. Growing urgency from governments and financial institutions means strong demand.</p>
+        <div class="salary-card mt-16"><span class="role">Typical Salary (US)</span><span class="range">$115K – $200K</span></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon card-icon--sky">📐</div>
+        <h3>Quantum Applications Scientist</h3>
+        <p>Bridge the gap between quantum capabilities and real business problems. Translate industry challenges into quantum-compatible formulations. Expected to grow significantly.</p>
+        <div class="salary-card mt-16"><span class="role">Typical Salary (US)</span><span class="range">$100K – $175K</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container reveal" style="max-width: 760px;">
+    <div class="section-header"><h2>Who's Hiring?</h2></div>
+    <div class="card-grid card-grid--3">
+      <div class="card text-center" style="padding: 24px;"><h3 style="font-size: 1rem;">Tech Giants</h3><p style="font-size: 0.85rem;">IBM, Google, Microsoft, Amazon (AWS), NVIDIA</p></div>
+      <div class="card text-center" style="padding: 24px;"><h3 style="font-size: 1rem;">Quantum Startups</h3><p style="font-size: 0.85rem;">IonQ, Rigetti, PsiQuantum, Quantinuum, Atom Computing</p></div>
+      <div class="card text-center" style="padding: 24px;"><h3 style="font-size: 1rem;">Finance</h3><p style="font-size: 0.85rem;">Goldman Sachs, JPMorgan, Barclays, HSBC</p></div>
+      <div class="card text-center" style="padding: 24px;"><h3 style="font-size: 1rem;">Defence &amp; Gov</h3><p style="font-size: 0.85rem;">DARPA, National Labs, GCHQ, NATO</p></div>
+      <div class="card text-center" style="padding: 24px;"><h3 style="font-size: 1rem;">Consulting</h3><p style="font-size: 0.85rem;">McKinsey, Booz Allen, Accenture, Deloitte</p></div>
+      <div class="card text-center" style="padding: 24px;"><h3 style="font-size: 1rem;">Pharma &amp; Energy</h3><p style="font-size: 0.85rem;">Merck, Roche, BP, ExxonMobil, Airbus</p></div>
+    </div>
+  </section>
+
+  <section class="section container reveal" style="max-width: 760px;">
+    <div class="section-header">
+      <h2>Skills You'll Need</h2>
+      <p>The specific mix depends on the role, but here's what employers consistently look for.</p>
+    </div>
+    <table class="comparison-table">
+      <thead><tr><th>Skill Area</th><th>Why It Matters</th><th>Key For</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Python programming</strong></td><td>The primary language for quantum SDKs (Qiskit, Cirq, PennyLane)</td><td>All software roles</td></tr>
+        <tr><td><strong>Linear algebra</strong></td><td>Quantum states and gates are represented as vectors and matrices</td><td>All roles</td></tr>
+        <tr><td><strong>Quantum mechanics basics</strong></td><td>Understanding superposition, entanglement, and measurement</td><td>All roles</td></tr>
+        <tr><td><strong>Probability &amp; statistics</strong></td><td>Quantum computing is inherently probabilistic</td><td>All roles</td></tr>
+        <tr><td><strong>Classical algorithms &amp; CS</strong></td><td>Quantum algorithms build on classical concepts; hybrid approaches are standard</td><td>Software &amp; algorithms</td></tr>
+        <tr><td><strong>Machine learning</strong></td><td>Growing intersection with quantum computing; many hybrid applications</td><td>Applications &amp; research</td></tr>
+        <tr><td><strong>Electrical/physics engineering</strong></td><td>Designing and controlling physical qubit systems</td><td>Hardware roles</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section container reveal" style="max-width: 760px;">
+    <div class="section-header">
+      <h2>Your Learning Roadmap</h2>
+      <p>A staged path from complete beginner to job-ready. Every resource mentioned here is available on our <a href="resources.html">Resources page</a>.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>Stage 1: Build Foundations</h3>
+        <p class="meta">1–3 Months</p>
+        <p>Learn Python programming if you don't already know it. Brush up on linear algebra and probability (Khan Academy is free and excellent). Take an introductory quantum computing course — the University of Chicago's "Quantum Computing for Everyone" on edX or the Open University's free course are great starting points.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Stage 2: Get Hands-On</h3>
+        <p class="meta">2–4 Months</p>
+        <p>Learn IBM's Qiskit framework using their free textbook and tutorials. Run quantum circuits on real quantum hardware through IBM Quantum (free access). Work through Quantum Country's spaced-repetition learning tool. Try Microsoft's Quantum Katas for structured coding challenges.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Stage 3: Go Deeper</h3>
+        <p class="meta">3–6 Months</p>
+        <p>Study quantum algorithms in depth (Shor's, Grover's, VQE). Take MIT OpenCourseWare's quantum computation course. Choose a specialisation: quantum software, error correction, applications, or hardware. Start contributing to open-source quantum projects and build a portfolio on GitHub.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Stage 4: Specialise &amp; Apply</h3>
+        <p class="meta">Ongoing</p>
+        <p>Pursue a certification (Microsoft Azure Quantum Developer, IBM Quantum). Attend quantum computing meetups, hackathons, and conferences. Apply for internships or junior roles — many companies value demonstrated skills and projects over formal degrees. Consider formal education (MSc/PhD) if targeting research scientist roles.</p>
+      </div>
+    </div>
+    <div class="key-point mt-32">
+      <div class="label">💡 Important note on education</div>
+      <p>While PhDs are common at senior research levels, many quantum software and applications roles are accessible with a bachelor's or master's degree plus demonstrable skills. Building a public portfolio of quantum computing work on GitHub is one of the most effective things you can do.</p>
+    </div>
+  </section>
+
+  <section class="section container text-center reveal" style="padding-bottom: 32px;">
+    <h2 style="font-family: var(--font-display); font-size: 1.8rem; margin-bottom: 16px; font-weight: 400;">Ready to start learning?</h2>
+    <p style="color: var(--color-text-muted); margin-bottom: 28px;">We've curated the best free and paid resources to get you going.</p>
+    <a href="resources.html" class="btn btn--primary">Browse Resources →</a>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Quantum Explorer</div>
+      <ul class="footer-links">
+        <li><a href="fundamentals.html">Fundamentals</a></li>
+        <li><a href="applications.html">Applications</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="resources.html">Resources</a></li>
+      </ul>
+      <div class="footer-note">An open educational resource created by Anjana. Content researched and verified as of March 2026.<br>Built as a learning project with Claude AI assistance.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

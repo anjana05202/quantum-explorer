@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-World Applications — Quantum Explorer</title>
+  <meta name="description" content="Discover how quantum computing is being used today in drug discovery, finance, cybersecurity, logistics, and energy.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="atmosphere"></div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><span class="nav-logo-icon">Q</span> Quantum Explorer</a>
+      <button class="nav-hamburger" onclick="toggleNav()" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="fundamentals.html">Fundamentals</a></li>
+        <li><a href="applications.html" class="active">Applications</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="resources.html">Resources</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero container reveal">
+    <h1>Real-World Applications</h1>
+    <p>Quantum computing is moving from theory to practice. Here's where it's making a difference today — and where it's headed next.</p>
+  </header>
+
+  <section class="container reveal" style="max-width: 760px; margin: 0 auto; padding: 48px 24px;">
+    <p style="color: var(--color-text-muted);">As of 2026, quantum computing is transitioning from laboratory experiments to early commercial deployments. The technology is best suited for problems that involve simulating nature, optimising complex systems, or processing vast numbers of possibilities. Below are the sectors where quantum computing is having the most impact.</p>
+  </section>
+
+  <section class="section container" style="padding-top: 0;">
+    <div class="card-grid" style="gap: 24px;">
+
+      <div class="card reveal" style="padding: 40px;">
+        <div class="card-icon card-icon--rose">🧬</div>
+        <h3>Drug Discovery &amp; Healthcare</h3>
+        <p>Drug development is expensive, slow, and often fails in late stages. A key bottleneck is understanding how molecules behave — and this is something quantum computers are uniquely suited to simulate.</p>
+        <p style="margin-top: 12px;">Quantum algorithms can model molecular interactions at a level of detail impossible for classical computers. This could dramatically reduce the time and cost of identifying promising drug candidates, understanding protein folding, and predicting side effects before clinical trials.</p>
+        <div class="analogy-box" style="margin-top: 16px;">
+          <div class="label">What's happening now</div>
+          <p>In 2025, IonQ and Ansys ran a medical device simulation on a 36-qubit quantum computer that outperformed classical high-performance computing by 12% — one of the first documented cases of practical quantum advantage in a real-world application.</p>
+        </div>
+      </div>
+
+      <div class="card reveal" style="padding: 40px;">
+        <div class="card-icon card-icon--blue">📊</div>
+        <h3>Finance &amp; Risk Management</h3>
+        <p>Financial institutions deal with enormous datasets and interconnected variables — exactly the kind of complexity where quantum computing excels. Banks and asset managers are piloting quantum tools for risk modelling, option pricing, and portfolio optimisation.</p>
+        <p style="margin-top: 12px;">Quantum algorithms can perform faster analysis of trading strategies and run Monte Carlo simulations more efficiently, potentially uncovering patterns in market data that classical methods miss.</p>
+        <div class="analogy-box" style="margin-top: 16px;">
+          <div class="label">What's happening now</div>
+          <p>Major banks including Goldman Sachs and JPMorgan have established quantum computing research teams. Financial portfolio optimisation is one of the most commonly cited near-term use cases across the industry.</p>
+        </div>
+      </div>
+
+      <div class="card reveal" style="padding: 40px;">
+        <div class="card-icon card-icon--amber">🔐</div>
+        <h3>Cybersecurity &amp; Cryptography</h3>
+        <p>Quantum computing poses both a threat and an opportunity for cybersecurity. A powerful quantum computer could break widely-used RSA encryption using Shor's algorithm. But quantum mechanics also enables new forms of unbreakable encryption.</p>
+        <p style="margin-top: 12px;">This has triggered an urgent global push toward "post-quantum cryptography" — new encryption standards designed to be secure against quantum attacks. Governments, banks, and tech companies are already transitioning their systems.</p>
+        <div class="analogy-box" style="margin-top: 16px;">
+          <div class="label">What's happening now</div>
+          <p>NIST (the US standards body) has published its first post-quantum cryptography standards. Governments worldwide are mandating quantum-safe encryption transitions. Investment in quantum security has risen sharply.</p>
+        </div>
+      </div>
+
+      <div class="card reveal" style="padding: 40px;">
+        <div class="card-icon card-icon--green">🚛</div>
+        <h3>Logistics &amp; Supply Chain</h3>
+        <p>The logistics industry runs on complex systems requiring instant decisions across countless variables — delivery routes, inventory levels, warehouse placement, fleet scheduling. Quantum computers can explore vast solution spaces more efficiently than classical approaches.</p>
+        <p style="margin-top: 12px;">Quantum optimisation can reduce travel time, fuel consumption, and operating costs. It also helps companies respond faster to disruptions — rerouting deliveries, rebalancing stock, and adapting schedules in real time.</p>
+        <div class="analogy-box" style="margin-top: 16px;">
+          <div class="label">What's happening now</div>
+          <p>IBM has partnered with a commercial vehicle manufacturer to optimise deliveries across 1,200 locations in New York City, combining classical and quantum computing methods. Early adopters report measurable improvements in efficiency.</p>
+        </div>
+      </div>
+
+      <div class="card reveal" style="padding: 40px;">
+        <div class="card-icon card-icon--sky">⚡</div>
+        <h3>Energy &amp; Materials Science</h3>
+        <p>Designing better batteries, more efficient solar cells, and new superconducting materials all require understanding quantum-level behaviour of atoms and molecules. Quantum computers simulate quantum systems naturally — it's what they were designed for.</p>
+        <p style="margin-top: 12px;">Utilities and renewable energy companies are testing quantum models for power grid balancing, battery chemistry optimisation, and carbon capture material design.</p>
+        <div class="analogy-box" style="margin-top: 16px;">
+          <div class="label">What's happening now</div>
+          <p>Companies are using quantum simulation to model the chemistry of battery materials and catalysts. The energy sector is increasingly investing in quantum partnerships to tackle grid optimisation and sustainable materials design.</p>
+        </div>
+      </div>
+
+      <div class="card reveal" style="padding: 40px;">
+        <div class="card-icon card-icon--violet">🤖</div>
+        <h3>Artificial Intelligence &amp; Machine Learning</h3>
+        <p>Quantum computing could accelerate certain aspects of AI, particularly in training models on limited datasets, optimising neural network architectures, and solving complex classification problems. Hybrid quantum-classical systems are being explored to reduce both training time and energy consumption.</p>
+        <p style="margin-top: 12px;">This is still an early-stage application, but the intersection of quantum computing and AI is attracting significant research attention and investment.</p>
+        <div class="analogy-box" style="margin-top: 16px;">
+          <div class="label">What's happening now</div>
+          <p>Companies like NVIDIA are hiring quantum computing researchers to explore AI applications. Platforms like IBM's Qiskit and Google's Cirq include quantum machine learning libraries, and new research papers are published weekly.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section container reveal" style="max-width: 760px;">
+    <div class="section-header">
+      <h2>The Road Ahead</h2>
+      <p>A realistic timeline of what to expect from quantum computing.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>Now — 2026</h3>
+        <p class="meta">NISQ Era (Noisy Intermediate-Scale Quantum)</p>
+        <p>Quantum computers with 50–1,000+ qubits exist but are error-prone. Early pilot programmes in finance, pharma, and logistics. Hybrid quantum-classical systems are the practical approach. Post-quantum cryptography standards being adopted.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>2027 — 2030</h3>
+        <p class="meta">Early Practical Advantage</p>
+        <p>Hardware scaling to thousands of qubits with improved error correction. First commercially meaningful quantum advantages in specific applications. Cloud-based quantum computing becomes accessible to more organisations. Market projected to reach $5–20 billion.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>2030 — 2035+</h3>
+        <p class="meta">Fault-Tolerant Computing</p>
+        <p>Large-scale, fault-tolerant quantum computers become viable. Widespread enterprise adoption in targeted use cases. Quantum computing integrated with AI and classical HPC as standard practice.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container text-center reveal" style="padding-bottom: 32px;">
+    <h2 style="font-family: var(--font-display); font-size: 1.8rem; margin-bottom: 16px; font-weight: 400;">Interested in working in this field?</h2>
+    <p style="color: var(--color-text-muted); margin-bottom: 28px;">Explore the career opportunities, salary ranges, and learning roadmap.</p>
+    <a href="careers.html" class="btn btn--primary">Explore Careers →</a>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Quantum Explorer</div>
+      <ul class="footer-links">
+        <li><a href="fundamentals.html">Fundamentals</a></li>
+        <li><a href="applications.html">Applications</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="resources.html">Resources</a></li>
+      </ul>
+      <div class="footer-note">An open educational resource created by Anjana. Content researched and verified as of March 2026.<br>Built as a learning project with Claude AI assistance.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

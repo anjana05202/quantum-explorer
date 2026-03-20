@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum Explorer — Understand Quantum Computing</title>
+  <meta name="description" content="A free educational resource to understand quantum computing from scratch. Whether you're curious or career-planning, start your quantum journey here.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="atmosphere"></div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-logo-icon">Q</span>
+        Quantum Explorer
+      </a>
+      <button class="nav-hamburger" onclick="toggleNav()" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="fundamentals.html">Fundamentals</a></li>
+        <li><a href="applications.html">Applications</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="resources.html">Resources</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero container reveal">
+    <span class="hero-badge">Free Educational Resource</span>
+    <h1>Quantum computing will reshape the world. <em>Understand it before it does.</em></h1>
+    <p>A clear, jargon-free guide to quantum computing — from the basic science to real career opportunities. No physics degree required.</p>
+    <p style="font-size: 0.85rem; color: var(--color-text-dim); margin-bottom: 32px;">Created by <span style="color: var(--color-primary); font-weight: 600;">Anjana</span></p>
+    <div class="btn-group">
+      <a href="fundamentals.html" class="btn btn--primary">Start Learning →</a>
+      <a href="careers.html" class="btn btn--outline">Explore Careers</a>
+    </div>
+  </header>
+
+  <section class="section container">
+    <div class="section-header reveal">
+      <h2>Why Should You Care?</h2>
+      <p>Quantum computing isn't science fiction — it's already being used to solve problems classical computers simply cannot.</p>
+    </div>
+    <div class="stats-row reveal reveal-d1">
+      <div class="stat-item">
+        <div class="stat-number">$8.6B</div>
+        <div class="stat-label">Projected market size by 2027</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">$131K+</div>
+        <div class="stat-label">Average salary (US, 2026)</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">250K+</div>
+        <div class="stat-label">New quantum jobs predicted by 2030</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">76+</div>
+        <div class="stat-label">Major companies in the race</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container" style="padding-top: 0;">
+    <div class="section-header reveal">
+      <h2>Choose Your Path</h2>
+      <p>Whether you're simply curious or planning your next career move, we've built a path for you.</p>
+    </div>
+    <div class="card-grid card-grid--2 reveal reveal-d1">
+      <div class="pathway-card">
+        <span class="pathway-emoji">🔭</span>
+        <h3>I'm Curious</h3>
+        <p>You've heard the buzz and want to understand what quantum computing actually is — no maths, no jargon, just clear explanations with everyday analogies.</p>
+        <a href="fundamentals.html" class="btn btn--primary">Learn the Basics →</a>
+      </div>
+      <div class="pathway-card">
+        <span class="pathway-emoji">🎯</span>
+        <h3>I'm Career Planning</h3>
+        <p>You want to understand job roles, required skills, salary ranges, and a concrete roadmap to enter the quantum computing industry.</p>
+        <a href="careers.html" class="btn btn--primary">See Career Paths →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container reveal">
+    <div class="features-section">
+      <div class="section-header" style="margin-bottom: 40px;">
+        <h2>What This Site Covers</h2>
+      </div>
+      <div class="card-grid card-grid--3">
+        <div class="card">
+          <div class="card-icon card-icon--blue">⚛️</div>
+          <h3>Core Concepts</h3>
+          <p>Qubits, superposition, entanglement, and quantum gates — explained with visual analogies anyone can follow.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon card-icon--green">🏥</div>
+          <h3>Real Applications</h3>
+          <p>How quantum computing is being used today in drug discovery, finance, logistics, cybersecurity, and energy.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon card-icon--amber">💼</div>
+          <h3>Career Roadmap</h3>
+          <p>Job roles, salary data, required skills, and a step-by-step learning path from beginner to employable.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon card-icon--violet">🧠</div>
+          <h3>Key Algorithms</h3>
+          <p>What Shor's, Grover's, and VQE algorithms do and why they matter — without the maths overwhelm.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon card-icon--sky">🖥️</div>
+          <h3>Hardware Landscape</h3>
+          <p>Superconducting, trapped ion, photonic — the different approaches companies are betting on.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon card-icon--rose">📚</div>
+          <h3>Curated Resources</h3>
+          <p>Free courses, simulators, books, YouTube channels, and communities — annotated so you know where to start.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container text-center reveal">
+    <h2 style="font-family: var(--font-display); font-size: 1.8rem; margin-bottom: 16px; font-weight: 400;">Ready to begin?</h2>
+    <p style="color: var(--color-text-muted); margin-bottom: 28px;">Start with the fundamentals — it takes about 15 minutes to read and you'll understand more than most.</p>
+    <a href="fundamentals.html" class="btn btn--primary">Start with the Basics →</a>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Quantum Explorer</div>
+      <ul class="footer-links">
+        <li><a href="fundamentals.html">Fundamentals</a></li>
+        <li><a href="applications.html">Applications</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="resources.html">Resources</a></li>
+      </ul>
+      <div class="footer-note">An open educational resource created by Anjana. Content researched and verified as of March 2026.<br>Built as a learning project with Claude AI assistance.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
